@@ -1,7 +1,5 @@
-Welcome to the PMS_FINAL_REPO wiki!
-
-# Placement Management System
-
+# Placement Management System 
+##_welcome to wiki page_
 ## CONTENTS
 
 1. SYSTEM VISION
