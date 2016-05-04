@@ -8,3 +8,10 @@
 
 #### DATABASE
 `POSTGRESQL`
+
+#### IDE
+`Eclipse, NetBeans, GitHub Desktop`
+
+#### VERSION CONTROL
+`GitHub`
+
