@@ -12,9 +12,11 @@
 #### IDE
 `Eclipse, NetBeans, GitHub Desktop`
 
-#### VERSION CONTROL
-`GitHub`
+#### SOURCE CODE MANAGEMENT TOOL
+`Git 1.7`
 
 #### BUILD AUTOMATION TOOL
 `Maven 3.3`
 
+#### ONLINE REPOSITORY HOSTING
+`GitHub`
